@@ -5,6 +5,7 @@ I actively contribute to open source and enjoy working on mathematical problems.
 *I mainly contribute to:*
 
 - *[CPython](https://github.com/python/cpython)*
+- *[Pypy](https://github.com/pypy/pypy)*
 - *[NumPy](https://github.com/numpy/numpy)*
 - *[numpy/numtype](https://github.com/numpy/numtype)*
 - *[Scipy](https://github.com/scipy/scipy)*
